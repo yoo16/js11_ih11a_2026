@@ -61,7 +61,8 @@ function highlightAll() {
     clearFruits();
     // 見つかったすべてを取得（複数）
     // TODO: querySelectorAll(".fruit") の結果を、変数 fruits に代入
-    const fruits = []
+    const fruits = document.querySelectorAll('.fruit')
+    // const fruits = document.querySelectorAll('#fruitList > .fruit')
 
     // fruits を繰り返し
     fruits.forEach((fruit) => {
