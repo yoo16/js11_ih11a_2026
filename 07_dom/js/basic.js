@@ -27,6 +27,7 @@ const htmlBox = document.getElementById("htmlBox");
 
 // タグを含む文字列
 const tagString = "<strong>太字</strong>の文字";
+// const tagString = '<button onclick="alert(\'ok\')">Click</button>';
 
 function showTagString() {
     // TODO: textContent: タグも「ただの文字」として表示される
@@ -49,10 +50,10 @@ function highlightFirst() {
     clearFruits();
     // TODO: 最初に見つかった1つだけ取得
     // querySelector(".fruit") の結果を、変数 first に代入
-    const first = ""
+    const first = document.querySelector('.fruit')
     // TODO: スタイルの背景色を変更
-    // first.style.backgroundColor に selectedColor を代入
-
+    // first.style.backgroundColor に SELECTED_COLOR を代入
+    first.style.backgroundColor = SELECTED_COLOR
 }
 
 // 3-2. querySelectorAll() で複数取得してハイライト
