@@ -73,6 +73,7 @@ function highlightAll() {
     // 見つかった数を表示
     const message = `${fruits.length} 件`;
     // TODO: id="fruitCount" の textContent に message を代入
+    document.querySelector('#fruitCount').textContent = message
 }
 
 // 4. CSS セレクタで指定してハイライト
@@ -80,8 +81,10 @@ function highlightSelector(selector) {
     clearFruits();
     // CSS と同じ書き方で指定できる
     // TODO: querySelector(selector) の結果を、変数 target に代入
-    const target = {}
+    // const target = document.querySelector("#lastFruit")
+    const target = document.querySelector(selector)
     // TODO: target.style.backgroundColor に SELECTED_COLOR を代入
+    target.style.backgroundColor = SELECTED_COLOR
 }
 
 // 5. 選択を解除
